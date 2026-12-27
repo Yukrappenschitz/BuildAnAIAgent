@@ -15,6 +15,7 @@ def main() -> None:
         return
 
     expression = " ".join(sys.argv[1:])
+    print(f"DEBUG: expression = '{expression}'")  # Added debug line
     try:
         result = calculator.evaluate(expression)
         if result is not None:
@@ -27,4 +28,4 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main() 
+    main()
